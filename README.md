@@ -8,7 +8,7 @@ A macOS Milkdrop visualizer that reacts to system audio in real time.
 - Presets cycle every 30 seconds across a ~14-hour rotation
 - Built with Swift + WKWebView + [Butterchurn](https://github.com/jberg/butterchurn)
 
-![screenshot placeholder](screenshot.png)
+(<img width="1920" height="1080" alt="2026-07-28 16-19-54 newbold wvn_frame_013" src="https://github.com/user-attachments/assets/57e08968-5455-4a00-bb35-6d91ae39b36d" />)
 
 ---
 
